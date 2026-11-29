@@ -1,11 +1,11 @@
-# RepoMind 🧠
+# RepoMind 
 
 > **Deterministic Software Architecture Intelligence & GraphRAG Platform**  
 > *Transform raw source code into an interactive Code Property Graph with verified blast-radius impact analysis and zero-hallucination architectural reasoning.*
 
 ---
 
-## 🌟 Overview
+##  Overview
 
 Modern coding assistants feed raw source files directly into large language model context windows. While effective for localized code generation, this approach fails on repository-scale architecture: it suffers from context degradation (*"Lost in the Middle"*), produces non-deterministic hallucinations, and cannot reliably calculate the blast radius of structural changes.
 
@@ -19,7 +19,7 @@ Modern coding assistants feed raw source files directly into large language mode
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 - Python 3.10+ (virtual environment at `venv\`)
@@ -46,7 +46,7 @@ Both launchers automatically initialize the environment and start:
 
 ---
 
-## 🏗️ System Architecture
+##  System Architecture
 
 ```
                     ┌────────────────────────┐
@@ -86,7 +86,7 @@ Both launchers automatically initialize the environment and start:
 
 ---
 
-## 🛠️ Key Capabilities & Route Map
+##  Key Capabilities & Route Map
 
 | Page / Route | Primary Capability | Key Architectural Feature |
 |---|---|---|
@@ -102,7 +102,7 @@ Both launchers automatically initialize the environment and start:
 
 ---
 
-## 📡 REST API Reference
+##  REST API Reference
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -118,7 +118,7 @@ Both launchers automatically initialize the environment and start:
 
 ---
 
-## 🧪 Testing & Verification
+##  Testing & Verification
 
 Run the comprehensive end-to-end integration test suite:
 
@@ -136,14 +136,4 @@ Run frontend TypeScript compilation & production build:
 
 ---
 
-## 🎓 Academic Defense & Viva Resources
 
-For oral examination, viva defense, or project presentations, consult the detailed guide:
-👉 **[VIVA_CHEATSHEET.md](VIVA_CHEATSHEET.md)**
-
-Includes:
-- 30-Second Elevator Pitch
-- Mathematical Proofs (In-Degree Centrality & BFS Depth Decay)
-- Top 10 Toughest Viva Examiner Questions & Model Answers
-- 5-Minute Live Demonstration Script
-- Hardware & Latency Benchmarks
