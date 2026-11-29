@@ -1,0 +1,27 @@
+# RepoMind Backend Dependencies
+# 100% Cloud AI — no local model downloads required
+
+# Web framework
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+
+# Code intelligence
+networkx>=3.2.1
+tree-sitter>=0.22.0
+tree-sitter-python
+tree-sitter-javascript
+tree-sitter-typescript
+
+# HTTP client (Groq + Jina AI cloud calls)
+httpx>=0.27.0
+
+# Git integration
+GitPython>=3.1.42
+
+# Numeric (cosine similarity for embeddings — tiny, no GPU)
+numpy>=1.26.0
+
+# Env + testing
+python-dotenv>=1.0.0
+pytest>=8.0.0
